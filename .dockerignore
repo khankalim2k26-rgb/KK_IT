@@ -1,0 +1,11 @@
+IT_skill/node_modules
+IT_skill/vendor
+IT_skill/.env
+IT_skill/public/storage
+IT_skill/storage/*.key
+IT_skill/bootstrap/cache/*
+.git
+.github
+render.yaml
+Dockerfile
+.dockerignore
